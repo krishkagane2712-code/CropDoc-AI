@@ -1,0 +1,25 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# Local runtime state & caches (raw dataset preserved separately)
+data/raw/
+data/cropdoc.db
+data/uploads/
+data/gradcam/
+data/cache/
+*.tmp
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
